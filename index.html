@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIXORA - Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">✦ Image verse.</div>
+    <p>A WORLD OF BEAUTIFUL VISUALS</p>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>See The World<br><span>Differently.</span></h1>
+        <p>Explore beautiful photography, amazing places and creative moments.</p>
+    </section>
+
+    <div class="toolbar">
+
+        <div class="filters">
+            <button class="filter active" data-category="all">All</button>
+            <button class="filter" data-category="nature">Nature</button>
+            <button class="filter" data-category="travel">Travel</button>
+            <button class="filter" data-category="architecture">Architecture</button>
+            <button class="filter" data-category="minimal">Minimal</button>
+        </div>
+
+        <input type="search" id="search" placeholder="Search images...">
+
+    </div>
+
+    <div class="gallery" id="gallery"></div>
+
+</main>
+
+<footer>
+    © 2026 Image verse. | Explore. Discover. Experience.
+</footer>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+
+    <button class="close" id="close">×</button>
+
+    <button class="nav prev" id="prev">❮</button>
+
+    <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="Gallery image">
+        <h3 id="caption"></h3>
+        <p id="counter"></p>
+    </div>
+
+    <button class="nav next" id="next">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
